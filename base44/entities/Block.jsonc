@@ -1,0 +1,18 @@
+{
+  "name": "Block",
+  "type": "object",
+  "properties": {
+    "blockerUserId": {
+      "type": "string",
+      "description": "\u05de\u05d6\u05d4\u05d4 \u05d7\u05d5\u05e1\u05dd"
+    },
+    "blockedUserId": {
+      "type": "string",
+      "description": "\u05de\u05d6\u05d4\u05d4 \u05e0\u05d7\u05e1\u05dd"
+    }
+  },
+  "required": [
+    "blockerUserId",
+    "blockedUserId"
+  ]
+}

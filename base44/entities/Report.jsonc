@@ -1,0 +1,44 @@
+{
+  "name": "Report",
+  "type": "object",
+  "properties": {
+    "reporterUserId": {
+      "type": "string",
+      "description": "\u05de\u05d6\u05d4\u05d4 \u05de\u05d3\u05d5\u05d5\u05d7"
+    },
+    "reportedUserId": {
+      "type": "string",
+      "description": "\u05de\u05d6\u05d4\u05d4 \u05de\u05d3\u05d5\u05d5\u05d7 \u05e2\u05dc\u05d9\u05d5"
+    },
+    "reason": {
+      "type": "string",
+      "enum": [
+        "fake_profile",
+        "disrespectful",
+        "harassment",
+        "inappropriate_photo",
+        "other"
+      ],
+      "description": "\u05e1\u05d9\u05d1\u05d4"
+    },
+    "description": {
+      "type": "string",
+      "description": "\u05ea\u05d9\u05d0\u05d5\u05e8"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "new",
+        "in_progress",
+        "closed"
+      ],
+      "default": "new",
+      "description": "\u05e1\u05d8\u05d8\u05d5\u05e1"
+    }
+  },
+  "required": [
+    "reporterUserId",
+    "reportedUserId",
+    "reason"
+  ]
+}

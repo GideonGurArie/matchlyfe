@@ -1,0 +1,28 @@
+{
+  "name": "Match",
+  "type": "object",
+  "properties": {
+    "userAId": {
+      "type": "string",
+      "description": "\u05de\u05e9\u05ea\u05de\u05e9 \u05d0"
+    },
+    "userBId": {
+      "type": "string",
+      "description": "\u05de\u05e9\u05ea\u05de\u05e9 \u05d1"
+    },
+    "lastMessageAt": {
+      "type": "string",
+      "format": "date-time",
+      "description": "\u05d4\u05d5\u05d3\u05e2\u05d4 \u05d0\u05d7\u05e8\u05d5\u05e0\u05d4"
+    },
+    "isActive": {
+      "type": "boolean",
+      "default": true,
+      "description": "\u05d4\u05ea\u05d0\u05de\u05d4 \u05e4\u05e2\u05d9\u05dc\u05d4"
+    }
+  },
+  "required": [
+    "userAId",
+    "userBId"
+  ]
+}
